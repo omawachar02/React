@@ -1,0 +1,102 @@
+nav {
+    position: sticky;
+    justify-content: center;
+    margin-top: 30px;
+    align-items: center;
+    display: flex;
+    gap: 150px;
+    color: deeppink;
+    height: 40px;
+}
+
+span {
+    font-family: monospace;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.search-box {
+    position: relative;
+    width: 400px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 100px 10px 15px;
+    /* right padding for button */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.search-box button {
+    position: absolute;
+    right: 1px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 8px 15px;
+    border: none;
+    background: deeppink;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.NavButtons {
+    display: flex;
+    gap: 20px;
+}
+
+button:hover {
+    cursor: pointer;
+    border: 1px solid snow;
+    box-shadow: inset 0 0 2rem rgb(240, 178, 209);
+}
+
+button {
+    background: deeppink;
+    border-radius: 5px;
+    border: 1px solid deeppink;
+    height: 32px;
+    width: auto;
+    color: beige;
+}
+
+ul {
+    gap: 22px;
+    display: flex;
+    list-style: none;
+    margin-right: 40px;
+}
+
+ul li a {
+    /* padding: 10px; */
+    position: relative;
+    /* top: 100%; */
+    /* right: 10%; */
+    color: palevioletred;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    color: blue;
+}
+
+.filter-items {
+    justify-items: center;
+}
+
+.round-img {
+    border-radius: 50%;
+    margin-top: 30px;
+    height: 100px;
+    width: 100px;
+    /* background: image('MensWear.webp'); */
+}
+
+.mensimage {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
